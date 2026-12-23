@@ -19,7 +19,7 @@
     "primary": {
       "type": "button",
       "label": "Client Area",
-      "href": "https://my.netstreet.co.za"
+      "href": "https://my.netstreet.africa"
     }
   },
   "navigation": {
@@ -189,7 +189,7 @@
   },
   "appearance": {
     "strict": false,
-    "default": "dark"
+    "default": "light"
   },
   "footer": {
     "socials": {
